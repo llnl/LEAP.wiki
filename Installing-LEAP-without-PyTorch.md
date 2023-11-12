@@ -3,7 +3,9 @@ LEAP is mostly a C/C++/CUDA library and thus can be used without PyTorch and use
 
 ## Dependencies
 cmake version 3.0 or newer
+
 CUDA SDK 11.7 or newer
+
 gcc compiler for Linux, Visual Studio 2019 for Windows
 
 ## Linux
