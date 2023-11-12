@@ -33,5 +33,6 @@ $ python test_recon_NN.py --proj-fn sample_data/FORBILD_head_64_sino.npy --param
 
  
 ## Resource
-Information about python-c++ binding: https://realpython.com/python-bindings-overview/  
+The python binding uses pybind11.  Information about this python-c++ binding can be found below.
+https://realpython.com/python-bindings-overview/  
 https://pytorch.org/tutorials/advanced/cpp_extension.html  
