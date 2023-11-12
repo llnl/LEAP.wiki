@@ -8,6 +8,8 @@ CUDA SDK 11.7 or newer
 
 gcc compiler for Linux, Visual Studio 2019 for Windows
 
+If using the Python binding (leapctype.py), one only needs the standard Python packages, including numpy.
+
 ## Linux
 ```
 > cd LEAP
