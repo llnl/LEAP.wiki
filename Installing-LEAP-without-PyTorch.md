@@ -1,7 +1,7 @@
 
 LEAP is mostly a C/C++/CUDA library and thus can be used without PyTorch and used for general tomographic reconstruction.  The library can be used from other C/C++ software or from Python with the provided wrapper class.
 
-# Dependencies
+## Dependencies
 cmake version 3.0 or newer
 CUDA SDK 11.7 or newer
 gcc compiler for Linux, Visual Studio 2019 for Windows
