@@ -17,10 +17,8 @@ If using the Python binding (leapctype.py), one only needs the standard Python p
 ```
 
 ## Windows
-Run the command below and then open the solution file LEAP\win_build\leap.sln
 ```
 > cd LEAP
 > .\etc\win_build.bat
 ```
-
-Note that cuda compiler (nvcc) does not support gcc higher than 7.5.
+After running the command above, one may use Visual Studio to make changes and re-compile by using the solution file here: LEAP\win_build\leap.sln
