@@ -16,6 +16,14 @@ If using the Python binding (leapctype.py), one only needs the standard Python p
 > ./etc/build.sh
 ```
 
+## Livermore Computing (LC)
+```
+> module load gcc/8.3.0
+> module load cuda/11.7.0
+> cd LEAP
+> ./etc/build.sh
+```
+
 ## Windows
 ```
 > cd LEAP
