@@ -1,7 +1,9 @@
 ## Dependencies
 To use LEAP, you must install the following packages
-pybind11(https://pybind11.readthedocs.io/en/stable/installing.html)
-PyTorch(https://pytorch.org/get-started/locally/)
+
+[pybind11](https://pybind11.readthedocs.io/en/stable/installing.html)
+
+[PyTorch](https://pytorch.org/get-started/locally/)
 
 
 ## Installation
