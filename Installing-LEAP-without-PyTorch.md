@@ -13,6 +13,14 @@ Windows: [Visual Studio 2019](https://my.visualstudio.com/Downloads?q=visual%20s
 
 If using the Python binding (leapctype.py), one only needs the standard Python packages, including numpy.
 
+## Python Binding
+This LEAP API is bound to Python using ctypes (a standard Python package) with the file we provide called [leapctype.py](https://github.com/LLNL/LEAP/blob/main/src/leapctype.py).  To load and launch LEAP, use the following commands:
+```
+from leapctype import *
+leapct = tomographicModels()
+```
+See [test_ctypes.py](https://github.com/LLNL/LEAP/blob/main/demo/test_ctype.py) for a usage example.
+
 ## Linux
 ```
 > cd LEAP
