@@ -37,7 +37,7 @@ Please see our example code in "demo" directory: test_library.py and test_recon.
 
 below is an example run (assuming that FORBILD_head_64.npy exists in "sample_data" directory)  
 
-$ python test_recon_NN.py --proj-fn sample_data/FORBILD_head_64_sino.npy --param-fn sample_data/FORBILD_head_64_param.cfg 
+$ python test_recon_NN.py --proj-fn sample_data\FORBILD_head_64_sino.npy --param-fn sample_data\param_parallel64.cfg 
 
  
 ## Resource
