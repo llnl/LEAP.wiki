@@ -43,3 +43,6 @@ See [test_ctypes.py](https://github.com/LLNL/LEAP/blob/main/demo/test_ctype.py) 
 After running the command above, one may use Visual Studio to make changes and re-compile by using the solution file here: LEAP\win_build\leap.sln
 
 Be sure to switch from "Debug" to "Release"
+
+## Usage
+Please see our example scripts in the "demo_leapctype" directory.
