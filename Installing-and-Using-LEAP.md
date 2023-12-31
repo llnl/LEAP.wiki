@@ -19,8 +19,11 @@ To install LEAP package, use pip command:
 
 $ pip install .    
 
-It is strongly recommended to run "pip uninstall leapct" if you have installed the previous version.  
+It is strongly recommended to run "pip uninstall leapct" if you have installed the previous version.  If you run into an installation error, please re-run the install with the "-v" argument, i.e.,
 
+$ pip install -v .
+
+If this doesn't help resolve your issue, please open an issue and we'll see if we can help.
 
 ## Installation on Livermore Computing (Intel/Linux)
 
@@ -41,9 +44,9 @@ $ pip install .
 
 
 ## Usage
-Please see our example code in "demo" directory: test_library.py and test_recon.py   
+Please see our example scripts in "demo_leaptorch" directory: test_recon_NN.py, test_project_and_FBP.py, and test_recon_TV.py
 
-below is an example run (assuming that FORBILD_head_64.npy exists in "sample_data" directory)  
+below is an example run
 
-$ python test_recon_NN.py --proj-fn sample_data\FORBILD_head_64_sino.npy --param-fn sample_data\param_parallel64.cfg 
+$ python test_recon_NN.py
 
