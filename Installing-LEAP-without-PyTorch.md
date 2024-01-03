@@ -19,15 +19,22 @@ This LEAP API is bound to Python using ctypes (a standard Python package) with t
 from leapctype import *
 leapct = tomographicModels()
 ```
-See [demo_leapctype][(https://github.com/LLNL/LEAP/blob/main/demo/test_ctype.py](https://github.com/LLNL/LEAP/tree/main/demo_leapctype)) for a usage examples.
+See [demo_leapctype](https://github.com/LLNL/LEAP/tree/main/demo_leapctype) for a usage examples.
 
-## Linux
+## Install using PIP
+```
+mv setup.py setup_torch.py
+mv setup_ctype.py setup.py
+pip install .
+```
+
+## Install on Linux using CMake
 ```
 > cd LEAP
 > ./etc/build.sh
 ```
 
-## Livermore Computing (LC)
+## Install on Livermore Computing (LC) using CMake
 ```
 > module load gcc/8.3.0
 > module load cuda/11.7.0
@@ -35,7 +42,7 @@ See [demo_leapctype][(https://github.com/LLNL/LEAP/blob/main/demo/test_ctype.py]
 > ./etc/build.sh
 ```
 
-## Windows
+## Install on Windows using CMake
 ```
 > cd LEAP
 > .\etc\win_build.bat
