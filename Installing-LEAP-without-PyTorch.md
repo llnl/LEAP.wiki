@@ -19,7 +19,7 @@ This LEAP API is bound to Python using ctypes (a standard Python package) with t
 from leapctype import *
 leapct = tomographicModels()
 ```
-See [test_ctypes.py](https://github.com/LLNL/LEAP/blob/main/demo/test_ctype.py) for a usage example.
+See [demo_leapctype][(https://github.com/LLNL/LEAP/blob/main/demo/test_ctype.py](https://github.com/LLNL/LEAP/tree/main/demo_leapctype)) for a usage examples.
 
 ## Linux
 ```
