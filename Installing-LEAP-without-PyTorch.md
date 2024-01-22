@@ -31,7 +31,7 @@ pip install .
 ## Install on Linux using CMake
 ```
 > cd LEAP
-> ./etc/build.sh
+> sh ./etc/build.sh
 ```
 
 ## Install on Livermore Computing (LC) using CMake
