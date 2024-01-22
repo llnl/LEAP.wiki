@@ -30,22 +30,22 @@ pip install .
 
 ## Install on Linux using CMake
 ```
-> cd LEAP
-> sh ./etc/build.sh
+cd LEAP
+sh ./etc/build.sh
 ```
 
 ## Install on Livermore Computing (LC) using CMake
 ```
-> module load gcc/8.3.0
-> module load cuda/11.7.0
-> cd LEAP
-> ./etc/build.sh
+module load gcc/8.3.0
+module load cuda/11.7.0
+cd LEAP
+sh ./etc/build.sh
 ```
 
 ## Install on Windows using CMake
 ```
-> cd LEAP
-> .\etc\win_build.bat
+cd LEAP
+.\etc\win_build.bat
 ```
 After running the command above, one may use Visual Studio to make changes and re-compile by using the solution file here: LEAP\win_build\leap.sln
 
