@@ -52,4 +52,4 @@ After running the command above, one may use Visual Studio to make changes and r
 Be sure to switch from "Debug" to "Release"
 
 ## Usage
-Please see our example scripts in the "demo_leapctype" directory.
+Please see our example scripts in the [demo_leapctype](https://github.com/LLNL/LEAP/tree/main/demo_leapctype) directory.
