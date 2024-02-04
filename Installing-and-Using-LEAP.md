@@ -44,12 +44,8 @@ $ pip install .
 
 
 ## Usage
-Please see our example scripts in the "demo_leaptorch" directory: test_recon_NN.py, test_project_and_FBP.py, and test_recon_TV.py
+Please see our example scripts in the [demo_leaptorch](https://github.com/LLNL/LEAP/tree/main/demo_leaptorch) directory.
 
-below is an example run
-
-$ python test_recon_NN.py
-
-We also highly recommend looking at the example scripts in the "demo_leapctype" directory.  These contain examples of specifying other geometries and other use cases.
+We also highly recommend looking at the example scripts in the [demo_leapctype](https://github.com/LLNL/LEAP/tree/main/demo_leapctype) directory.  These contain examples of specifying other geometries and other use cases.
 
 
