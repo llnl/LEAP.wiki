@@ -5,7 +5,7 @@ To use LEAP, you must install the following packages
 
 [cmake version 3.23 or newer](https://cmake.org/download/)
 
-[CUDA toolkit 11.7 or newer](https://developer.nvidia.com/cuda-downloads)
+[CUDA toolkit 11.7 or newer](https://developer.nvidia.com/cuda-downloads) (See section below about compiling without a GPU or on Mac)
 
 Linux: gcc compiler
 
@@ -42,6 +42,8 @@ $ module load gcc/8.3.0
 $ module load cuda/11.7.0   
 $ pip install .  
 
+## Building without a GPU or on Mac
+All you need to do here is swap the CMake file.  Rename cpu_CMakeLists.txt to CMakeLists.txt.  Then you can follow any of the install instructions above.
 
 ## Usage
 Please see our example scripts in the [demo_leaptorch](https://github.com/LLNL/LEAP/tree/main/demo_leaptorch) directory.
