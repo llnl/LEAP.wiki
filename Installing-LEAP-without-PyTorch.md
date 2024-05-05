@@ -4,7 +4,7 @@ LEAP is mostly a C/C++/CUDA library and thus can be used without PyTorch and use
 ## Dependencies
 [cmake version 3.23 or newer](https://cmake.org/download/)
 
-[CUDA toolkit 11.7 or newer](https://developer.nvidia.com/cuda-downloads)
+[CUDA toolkit 11.7 or newer](https://developer.nvidia.com/cuda-downloads) (See section below about compiling without a GPU or on Mac)
 
 Linux: gcc compiler
 
@@ -28,7 +28,7 @@ mv setup_ctype.py setup.py
 pip install .
 ```
 
-## Install on Linux using CMake
+## Install on Linux or Mac using CMake
 ```
 cd LEAP
 sh ./etc/build.sh
@@ -50,6 +50,9 @@ cd LEAP
 After running the command above, one may use Visual Studio to make changes and re-compile by using the solution file here: LEAP\win_build\leap.sln
 
 Be sure to switch from "Debug" to "Release"
+
+## Building without a GPU or on Mac
+All you need to do here is swap the CMake file.  Rename cpu_CMakeLists.txt to CMakeLists.txt.  Then you can follow any of the install instructions above.
 
 ## Usage
 Please see our example scripts in the [demo_leapctype](https://github.com/LLNL/LEAP/tree/main/demo_leapctype) directory.
