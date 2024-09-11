@@ -24,3 +24,5 @@ b) Each time you wish to use LEAP add the following two lines to the top of your
 import sys
 sys.path.append(full path to the location of the LEAP src folder)
 ```
+There is nothing else you need to do here.  Note that in this option you are not really installing LEAP, you are just copying the necessary files to some location (any location) on your computer and then letting python know where to find the files it needs to run LEAP.
+
