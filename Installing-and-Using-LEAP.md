@@ -43,7 +43,7 @@ $ module load cuda/11.7.0
 $ pip install .  
 
 ## Building without a GPU or on Mac
-All you need to do here is swap the CMake file.  Rename cpu_CMakeLists.txt to CMakeLists.txt.  Then you can follow any of the install instructions above.
+If you are building on a Mac, you will have to install gcc.  First, you need to swap the CMake file by renaming cpu_CMakeLists.txt to CMakeLists.txt.  Then you can follow any of the install instructions above.
 
 ## Usage
 Please see our example scripts in the [demo_leaptorch](https://github.com/LLNL/LEAP/tree/main/demo_leaptorch) directory.
