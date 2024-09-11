@@ -1,0 +1,1 @@
+We recommend using the LEAP pip install method outlined earlier, but if you are still having issues installing LEAP, you can use the precompiled dynamic libraries.
