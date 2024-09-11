@@ -52,7 +52,8 @@ After running the command above, one may use Visual Studio to make changes and r
 Be sure to switch from "Debug" to "Release"
 
 ## Building without a GPU or on Mac
-All you need to do here is swap the CMake file.  Rename cpu_CMakeLists.txt to CMakeLists.txt (in the src folder).  Then you can follow any of the install instructions above.
+If you are building on a Mac, you will have to install gcc.  First, you need to swap the CMake file by renaming cpu_CMakeLists.txt to CMakeLists.txt (in the src folder).  Then you can follow any of the install instructions above.
+
 
 ## Usage
 Please see our example scripts in the [demo_leapctype](https://github.com/LLNL/LEAP/tree/main/demo_leapctype) directory.
