@@ -3,7 +3,7 @@ To use LEAP, you must install the following packages
 
 [PyTorch](https://pytorch.org/get-started/locally/)
 
-[cmake version 3.23 or newer](https://cmake.org/download/)
+[cmake version 3.23.3 or newer](https://cmake.org/download/)
 
 [CUDA toolkit 11.7 or newer](https://developer.nvidia.com/cuda-downloads) (See section below about compiling without a GPU or on Mac)
 
